@@ -121,8 +121,6 @@ export const PORTFOLIO_DATA = {
     roles: [
       'Aspiring AI Engineer',
       'Python Developer',
-      'Computer Vision Builder',
-      'Robotics Enthusiast',
       'Full-Stack Problem Solver',
     ],
     heroDescription:
