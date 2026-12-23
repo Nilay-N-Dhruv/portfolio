@@ -18,7 +18,9 @@ export function HeroSection({ onOpenResume, onListenIntro }: HeroSectionProps) {
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReducedMotion) return;
+    const typeDelay = prefersReducedMotion ? 90 : 65;
+    const holdDelay = prefersReducedMotion ? 2600 : 2100;
+    const deleteDelay = prefersReducedMotion ? 50 : 35;
 
     const currentRole = roles[roleIndex];
     let timeoutId: number;
@@ -26,18 +28,20 @@ export function HeroSection({ onOpenResume, onListenIntro }: HeroSectionProps) {
     if (!deleting && displayText.length < currentRole.length) {
       timeoutId = window.setTimeout(
         () => setDisplayText(currentRole.slice(0, displayText.length + 1)),
-        65
+        typeDelay
       );
     } else if (!deleting && displayText.length === currentRole.length) {
-      timeoutId = window.setTimeout(() => setDeleting(true), 2100);
+      timeoutId = window.setTimeout(() => setDeleting(true), holdDelay);
     } else if (deleting && displayText.length > 0) {
       timeoutId = window.setTimeout(
         () => setDisplayText(currentRole.slice(0, displayText.length - 1)),
-        35
+        deleteDelay
       );
     } else {
-      setDeleting(false);
-      setRoleIndex((prev) => (prev + 1) % roles.length);
+      timeoutId = window.setTimeout(() => {
+        setDeleting(false);
+        setRoleIndex((prev) => (prev + 1) % roles.length);
+      }, 280);
     }
 
     return () => window.clearTimeout(timeoutId);
@@ -113,28 +117,30 @@ export function HeroSection({ onOpenResume, onListenIntro }: HeroSectionProps) {
         </div>
 
         <div className="flex justify-center items-center">
-          <TiltCard className="float-slow" maxTilt={7}>
-            <div className="relative w-[min(370px,84vw)] aspect-[1/1.04] rounded-[30px] p-3 bg-gradient-to-br from-[#1A73E8]/15 via-[#4285F4]/8 to-white border border-[#DADCE0] shadow-[0_20px_50px_rgba(32,33,36,0.12)]">
-              <div className="relative w-full h-full rounded-[20px] overflow-hidden bg-[#F1F3F4]">
-                <SafeImage
-                  src={PORTFOLIO_DATA.personal.profileImage}
-                  alt="Portrait of Nilay Dhruv, Aspiring AI Engineer and Python Developer"
-                  fallbackLabel="Nilay Dhruv"
-                  loading="eager"
-                  className="w-full h-full object-cover object-top"
-                />
-                <div className="absolute bottom-3.5 left-3.5 right-3.5 px-3.5 py-2.5 rounded-2xl bg-white/95 border border-[#DADCE0] shadow-[0_4px_16px_rgba(32,33,36,0.1)] flex items-center justify-between gap-2 text-xs text-[#202124]">
-                  <span className="inline-flex items-center gap-2 font-medium truncate">
-                    <span className="w-2 h-2 rounded-full bg-[#34A853] shrink-0" aria-hidden="true" />
-                    <span className="truncate">{PORTFOLIO_DATA.personal.badgeText}</span>
-                  </span>
-                  <span className="font-mono-tech text-[#1A73E8] font-medium whitespace-nowrap shrink-0">
-                    {PORTFOLIO_DATA.personal.badgeMeta}
-                  </span>
+          <div className="float-slow">
+            <TiltCard maxTilt={7}>
+              <div className="relative w-[min(370px,84vw)] aspect-[1/1.04] rounded-[30px] p-3 bg-gradient-to-br from-[#1A73E8]/15 via-[#4285F4]/8 to-white border border-[#DADCE0] shadow-[0_20px_50px_rgba(32,33,36,0.12)]">
+                <div className="relative w-full h-full rounded-[20px] overflow-hidden bg-[#F1F3F4]">
+                  <SafeImage
+                    src={PORTFOLIO_DATA.personal.profileImage}
+                    alt="Portrait of Nilay Dhruv, Aspiring AI Engineer and Python Developer"
+                    fallbackLabel="Nilay Dhruv"
+                    loading="eager"
+                    className="w-full h-full object-cover object-top"
+                  />
+                  <div className="absolute bottom-3.5 left-3.5 right-3.5 px-3.5 py-2.5 rounded-2xl bg-white/95 border border-[#DADCE0] shadow-[0_4px_16px_rgba(32,33,36,0.1)] flex items-center justify-between gap-2 text-xs text-[#202124]">
+                    <span className="inline-flex items-center gap-2 font-medium truncate">
+                      <span className="w-2 h-2 rounded-full bg-[#34A853] shrink-0" aria-hidden="true" />
+                      <span className="truncate">{PORTFOLIO_DATA.personal.badgeText}</span>
+                    </span>
+                    <span className="font-mono-tech text-[#1A73E8] font-medium whitespace-nowrap shrink-0">
+                      {PORTFOLIO_DATA.personal.badgeMeta}
+                    </span>
+                  </div>
                 </div>
               </div>
-            </div>
-          </TiltCard>
+            </TiltCard>
+          </div>
         </div>
       </div>
     </section>
