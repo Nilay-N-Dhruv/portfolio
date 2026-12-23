@@ -132,7 +132,7 @@ export const PORTFOLIO_DATA = {
   about: {
     heading: 'BEYOND THE CODE',
     introduction: [
-      "Hello, I'm Nilay Dhruv, an aspiring AI Engineer and developer passionate about building intelligent applications, exploring emerging technologies, and transforming innovative ideas into practical solutions.",
+      "Hello, I'm Nilay Dhruv, an aspiring to be a AI Engineer and developer ,i am passionate about building intelligent applications, exploring emerging technologies, and transforming innovative ideas into practical solutions.",
       'My journey involves Python development, computer vision, application development, robotics innovation, and AI-powered projects.',
       'I enjoy experimenting with technology, learning new concepts, and creating solutions that make a meaningful difference.',
     ],
@@ -205,14 +205,17 @@ export const PORTFOLIO_DATA = {
       id: 'robofest-4',
       badge: 'Robotics Competition',
       date: 'Participant',
-      title: 'Robofest 4.0 – Robotics Innovation',
+      title: "Robofest 5.0 – India's biggest Robotics Innovation",
       organization: 'Robotics & Hardware Prototyping',
       description:
         "Participated in India's major robotics competition, exploring applied robotics engineering and intelligent automation.",
       highlights: [
-        'Participated in Robofest 4.0',
+        'Participated in Robofest 5.0',
         'Robot design & engineering innovation',
+        'Contributed to a patented innovation'
       ],
+      image: './assets/images/robofest-patent.jpg',
+      patentUrl: './assets/certificates/robofest-patent.pdf'
     },
     {
       id: 'be10x-workshop',
