@@ -1,3 +1,4 @@
+
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 import { TiltCard } from './TiltCard';
 
@@ -10,12 +11,14 @@ export function AchievementsSection() {
             <span className="w-6 h-[2px] rounded bg-[#1A73E8]" aria-hidden="true" />
             <span>Recognition</span>
           </div>
+
           <h2
             className="font-display font-bold tracking-[-0.02em] leading-[1.16] text-[#202124]"
             style={{ fontSize: 'clamp(2rem, 3.5vw, 2.85rem)' }}
           >
             MILESTONES &amp; RECOGNITION
           </h2>
+
           <p className="mt-3.5 text-[#5F6368] text-[1.03rem] leading-relaxed max-w-[60ch]">
             Verified competitions, workshops, and industry internships across AI, robotics, and
             full-stack Python development.
@@ -26,6 +29,7 @@ export function AchievementsSection() {
           {PORTFOLIO_DATA.achievements.map((item) => (
             <TiltCard key={item.id} maxTilt={4} className="h-full">
               <article className="glass-card p-6 h-full flex flex-col gap-3">
+
                 <div className="flex items-center justify-between gap-2 text-[0.76rem] font-mono-tech">
                   <span className="font-semibold text-[#1A73E8]">{item.badge}</span>
                   <span className="text-[#5F6368] shrink-0">{item.date}</span>
@@ -35,7 +39,9 @@ export function AchievementsSection() {
                   {item.title}
                 </h3>
 
-                <div className="text-sm font-semibold text-[#1E8E3E]">{item.organization}</div>
+                <div className="text-sm font-semibold text-[#1E8E3E]">
+                  {item.organization}
+                </div>
 
                 <p className="text-[0.94rem] text-[#5F6368] leading-relaxed flex-1">
                   {item.description}
@@ -47,16 +53,29 @@ export function AchievementsSection() {
                       key={hl}
                       className="text-[0.86rem] text-[#202124] pl-4 relative leading-snug"
                     >
-                      <span
-                        className="absolute left-0 text-[#1A73E8]"
-                        aria-hidden="true"
-                      >
+                      <span className="absolute left-0 text-[#1A73E8]" aria-hidden="true">
                         ▹
                       </span>
                       {hl}
                     </li>
                   ))}
                 </ul>
+
+                {/* View Patent Button */}
+                {'patentUrl' in item && item.patentUrl && (
+                  <div className="pt-3 mt-1 border-t border-[#E8EAED]">
+                    <a
+                      href={item.patentUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#1A73E8] text-white text-sm font-semibold hover:bg-[#1557B0] transition-all duration-300 shadow-sm hover:shadow-md"
+                    >
+                      View Patent
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                )}
+
               </article>
             </TiltCard>
           ))}
