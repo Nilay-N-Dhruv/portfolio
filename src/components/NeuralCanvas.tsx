@@ -24,7 +24,7 @@ export function NeuralCanvas() {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const prefersReducedMotion = false;
     const layerCounts = [4, 6, 6, 4];
     let nodes: NeuralNode[] = [];
     let edges: Array<[number, number]> = [];
