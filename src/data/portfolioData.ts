@@ -209,13 +209,13 @@ export const PORTFOLIO_DATA = {
     {
       id: 'robofest-4',
       badge: 'Robotics Competition',
-      date: 'Participant',
+      date: 'National Participant',
       title: "Robofest 5.0 – India's biggest Robotics Innovation",
       organization: 'Robotics & Hardware Prototyping',
       description:
-        "Participated in India's major robotics competition, exploring applied robotics engineering and intelligent automation.",
+        "Participated in India's major robotics competition & reached at final round, exploring applied robotics engineering and intelligent automation.",
       highlights: [
-        'Participated in Robofest 5.0',
+        'Represented Gandhinagar University',
         'Robot design & engineering innovation',
         'Contributed to a patented innovation'
       ],
