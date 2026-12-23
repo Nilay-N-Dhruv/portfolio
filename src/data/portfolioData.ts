@@ -193,15 +193,16 @@ export const PORTFOLIO_DATA = {
     {
       id: 'aithon-2',
       badge: 'National Hackathon',
-      date: 'National Recognition',
+      date: '23 oct 2026',
       title: 'Aithôn 2.0 – Top 20 in India',
       organization: 'Team Provexa • Gandhinagar University',
       description:
         'Earned Top 20 recognition across India with Team Provexa, representing Gandhinagar University in AI innovation.',
       highlights: [
         'Top 20 team nationwide',
-        'Represented Gandhinagar University',
         'AI innovation & prototyping',
+        'Developed Skillsetra, an innovative skill-development project',
+        'Represented Gandhinagar University at Amrutvahini College of Engineering, Sangamner, Maharashtra'
       ],
       certificateUrl: '/assets/certificates/aithon-certificate.pdf',
       linkedinUrl: 'https://lnkd.in/p/dxPDj_5F', // Add the URL of your LinkedIn post here
@@ -209,13 +210,13 @@ export const PORTFOLIO_DATA = {
     {
       id: 'robofest-4',
       badge: 'Robotics Competition',
-      date: 'National Participant',
+      date: '23 Mar 2026',
       title: "Robofest 5.0 – India's biggest Robotics Innovation",
       organization: 'Robotics & Hardware Prototyping',
       description:
         "Participated in India's major robotics competition & reached at final round, exploring applied robotics engineering and intelligent automation.",
       highlights: [
-        'Represented Gandhinagar University',
+        'Represented Marwadi University',
         'Robot design & engineering innovation',
         'Contributed to a patented innovation'
       ],
@@ -234,6 +235,10 @@ export const PORTFOLIO_DATA = {
         'Completed hands-on workshop on AI-powered productivity, Claude tools, and practical AI applications.',
       highlights: [
         'Completed on 17 December 2026',
+        'Explored Claude-powered AI tools',
+        'Discovered practical AI applications',
+        'Enhanced prompt engineering and AI tool utilization skills',
+        'Explored AI applications for problem-solving and efficiency'
         'Claude AI productivity workflows',
       ],
       certificateUrl: '/assets/certificates/be10x-certificate.pdf',
@@ -242,7 +247,7 @@ export const PORTFOLIO_DATA = {
     {
       id: 'codealpha-internship',
       badge: 'Online Internship',
-      date: 'Dec 2026',
+      date: '20 Dec 2026',
       title: 'Completed Online Internship',
       organization: 'CodeAlpha (Verified via GitHub)',
       description:
