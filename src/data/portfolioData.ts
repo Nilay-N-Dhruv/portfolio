@@ -234,12 +234,10 @@ export const PORTFOLIO_DATA = {
       description:
         'Completed hands-on workshop on AI-powered productivity, Claude tools, and practical AI applications.',
       highlights: [
-        'Completed on 17 December 2026',
         'Explored Claude-powered AI tools',
         'Discovered practical AI applications',
         'Enhanced prompt engineering and AI tool utilization skills',
         'Explored AI applications for problem-solving and efficiency',
-        'Claude AI productivity workflows',
       ],
       certificateUrl: '/assets/certificates/be10x-certificate.pdf',
       linkedinUrl: 'https://lnkd.in/p/dHe5SkA4', // Add the URL of your LinkedIn post here
