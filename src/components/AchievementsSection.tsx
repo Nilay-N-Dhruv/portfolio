@@ -90,7 +90,7 @@ export function AchievementsSection() {
                   item.patentUrl ||
                   item.linkedinUrl) && (
 
-                 <div className="flex flex-wrap items-center gap-2.5 pt-3 mt-1 border-t border-[#E8EAED]">
+                 <div className="grid grid-cols-2 gap-2.5 pt-3 mt-1 border-t border-[#E8EAED]">
 
                         {/* Certificate Button */}
                         {item.certificateUrl && (
