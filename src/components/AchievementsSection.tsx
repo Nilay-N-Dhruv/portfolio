@@ -92,49 +92,49 @@ export function AchievementsSection() {
 
                  <div className="flex flex-nowrap items-center gap-2.5 pt-3 mt-1 border-t border-[#E8EAED]">
 
-                    {/* Certificate Button */}
-                    {item.certificateUrl && (
-                      <a
-                        href={item.certificateUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`View certificate for ${item.title}`}
-                        className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-[#1A73E8] text-white text-sm font-semibold hover:bg-[#1557B0] transition-all duration-300 shadow-sm hover:shadow-md"
-                      >
-                        <span aria-hidden="true">▤</span>
-                        View Certificate ↗
-                      </a>
-                    )}
-
-                    {/* Patent Button */}
-                    {item.patentUrl && (
-                      <a
-                        href={item.patentUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`View patent for ${item.title}`}
-                        className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-[#1A73E8] text-white text-sm font-semibold hover:bg-[#1557B0] transition-all duration-300 shadow-sm hover:shadow-md"
-                      >
-                        <span aria-hidden="true">▤</span>
-                        View Patent ↗
-                      </a>
-                    )}
-
-                    {/* LinkedIn Button */}
-                    {item.linkedinUrl && (
-                      <a
-                        href={item.linkedinUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`View LinkedIn post for ${item.title}`}
-                        className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full border border-[#0A66C2] text-[#0A66C2] bg-white text-sm font-semibold hover:bg-[#E8F0FE] transition-all duration-300"
-                      >
-                        <span aria-hidden="true">in</span>
-                        LinkedIn Post ↗
-                      </a>
-                    )}
-
-                  </div>
+                        {/* Certificate Button */}
+                        {item.certificateUrl && (
+                          <a
+                            href={item.certificateUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`View certificate for ${item.title}`}
+                            className="inline-flex h-11 items-center justify-center gap-2 px-5 rounded-full bg-[#1A73E8] text-white text-sm font-semibold whitespace-nowrap hover:bg-[#1557B0] transition-all duration-300 shadow-sm hover:shadow-md"
+                          >
+                            <span aria-hidden="true">▤</span>
+                            View Certificate ↗
+                          </a>
+                        )}
+                      
+                        {/* Patent Button */}
+                        {item.patentUrl && (
+                          <a
+                            href={item.patentUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`View patent for ${item.title}`}
+                            className="inline-flex h-11 items-center justify-center gap-2 px-5 rounded-full bg-[#1A73E8] text-white text-sm font-semibold whitespace-nowrap hover:bg-[#1557B0] transition-all duration-300 shadow-sm hover:shadow-md"
+                          >
+                            <span aria-hidden="true">▤</span>
+                            View Patent ↗
+                          </a>
+                        )}
+                      
+                        {/* LinkedIn Button */}
+                        {item.linkedinUrl && (
+                          <a
+                            href={item.linkedinUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`View LinkedIn post for ${item.title}`}
+                            className="inline-flex h-11 items-center justify-center gap-2 px-5 rounded-full border border-[#0A66C2] text-[#0A66C2] bg-[#EAF2FD] text-sm font-semibold whitespace-nowrap hover:bg-[#DCE9FA] transition-all duration-300"
+                          >
+                            <span aria-hidden="true" className="font-bold">in</span>
+                            LinkedIn Post ↗
+                          </a>
+                        )}
+                      
+                      </div>
                 )}
 
               </article>
