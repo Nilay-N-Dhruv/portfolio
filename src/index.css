@@ -174,7 +174,9 @@
   html {
     scroll-behavior: auto;
   }
-  .float-slow,
+  .float-slow {
+    animation-duration: 9s;
+  }
   .animate-blink-cursor,
   .soundwave-speaking .soundwave-bar,
   .skeleton-shimmer {
