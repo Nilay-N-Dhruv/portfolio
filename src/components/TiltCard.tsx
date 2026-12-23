@@ -10,11 +10,11 @@ export function TiltCard({ children, className = '', maxTilt = 5 }: TiltCardProp
   const ref = useRef<HTMLDivElement>(null);
 
   const handleMove = (e: ReactPointerEvent<HTMLDivElement>) => {
-    if (e.pointerType !== 'mouse') return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
     const el = ref.current;
     if (!el) return;
     const rect = el.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
     const px = (e.clientX - rect.left) / rect.width - 0.5;
     const py = (e.clientY - rect.top) / rect.height - 0.5;
     el.style.transform = `perspective(900px) rotateX(${(-py * maxTilt).toFixed(2)}deg) rotateY(${(
@@ -25,7 +25,7 @@ export function TiltCard({ children, className = '', maxTilt = 5 }: TiltCardProp
   const handleLeave = () => {
     const el = ref.current;
     if (!el) return;
-    el.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) translateZ(0)';
+    el.style.transform = '';
   };
 
   return (
@@ -33,6 +33,7 @@ export function TiltCard({ children, className = '', maxTilt = 5 }: TiltCardProp
       ref={ref}
       onPointerMove={handleMove}
       onPointerLeave={handleLeave}
+      onPointerCancel={handleLeave}
       className={`transition-transform duration-200 ease-out will-change-transform ${className}`}
     >
       {children}
