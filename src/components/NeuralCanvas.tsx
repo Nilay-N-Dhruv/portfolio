@@ -98,7 +98,7 @@ export function NeuralCanvas() {
         }
       }
 
-      if (!prefersReducedMotion && now - lastPulseSpawn > 950) {
+      if (now - lastPulseSpawn > 950) {
         lastPulseSpawn = now;
         const pick = edges[Math.floor(Math.random() * edges.length)];
         if (pick) {
@@ -177,9 +177,7 @@ export function NeuralCanvas() {
         ctx!.stroke();
       }
 
-      if (!prefersReducedMotion) {
-        rafId = requestAnimationFrame(draw);
-      }
+      rafId = requestAnimationFrame(draw);
     }
 
     const onMove = (e: PointerEvent) => {
@@ -192,7 +190,7 @@ export function NeuralCanvas() {
       mouseY = -999;
     };
     const onClick = () => {
-      if (!prefersReducedMotion) spawnWave();
+      spawnWave();
     };
 
     buildNetwork();
