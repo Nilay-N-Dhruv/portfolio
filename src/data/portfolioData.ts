@@ -202,7 +202,7 @@ export const PORTFOLIO_DATA = {
         'Top 20 team nationwide',
         'AI innovation & prototyping',
         'Developed Skillsetra, an innovative skill-development project',
-        'Represented Gandhinagar University at Amrutvahini College of Engineering, Sangamner, Maharashtra'
+        'Represented Gandhinagar University at Amrutvahini College of Engineering, Sangamner, Maharashtra',
       ],
       certificateUrl: '/assets/certificates/aithon-certificate.pdf',
       linkedinUrl: 'https://lnkd.in/p/dxPDj_5F', // Add the URL of your LinkedIn post here
@@ -218,7 +218,7 @@ export const PORTFOLIO_DATA = {
       highlights: [
         'Represented Marwadi University',
         'Robot design & engineering innovation',
-        'Contributed to a patented innovation'
+        'Contributed to a patented innovation',
       ],
       certificateUrl: '/assets/certificates/robofest-certificate.pdf',
       linkedinUrl: 'https://lnkd.in/p/dQgZc5Ch', // Add the URL of your LinkedIn post here
@@ -238,7 +238,7 @@ export const PORTFOLIO_DATA = {
         'Explored Claude-powered AI tools',
         'Discovered practical AI applications',
         'Enhanced prompt engineering and AI tool utilization skills',
-        'Explored AI applications for problem-solving and efficiency'
+        'Explored AI applications for problem-solving and efficiency',
         'Claude AI productivity workflows',
       ],
       certificateUrl: '/assets/certificates/be10x-certificate.pdf',
