@@ -25,6 +25,9 @@ export interface AchievementItem {
   organization: string;
   description: string;
   highlights: string[];
+  certificateUrl?: string;
+  patentUrl?: string;
+  linkedinUrl?: string;
 }
 
 export interface SkillItem {
@@ -200,6 +203,8 @@ export const PORTFOLIO_DATA = {
         'Represented Gandhinagar University',
         'AI innovation & prototyping',
       ],
+      certificateUrl: '/assets/certificates/aithon-certificate.pdf',
+      linkedinUrl: 'https://lnkd.in/p/dxPDj_5F', // Add the URL of your LinkedIn post here
     },
     {
       id: 'robofest-4',
@@ -214,6 +219,8 @@ export const PORTFOLIO_DATA = {
         'Robot design & engineering innovation',
         'Contributed to a patented innovation'
       ],
+      certificateUrl: '/assets/certificates/robofest-certificate.pdf',
+      linkedinUrl: 'https://lnkd.in/p/dQgZc5Ch', // Add the URL of your LinkedIn post here
       image: './assets/images/robofest-patent.jpg',
       patentUrl: './assets/certificates/robofest-patent.pdf'
     },
@@ -229,6 +236,8 @@ export const PORTFOLIO_DATA = {
         'Completed on 17 December 2026',
         'Claude AI productivity workflows',
       ],
+      certificateUrl: '/assets/certificates/be10x-certificate.pdf',
+      linkedinUrl: 'https://lnkd.in/p/dHe5SkA4', // Add the URL of your LinkedIn post here
     },
     {
       id: 'codealpha-internship',
@@ -243,6 +252,8 @@ export const PORTFOLIO_DATA = {
         'CodeAlpha_FAQChatbot',
         'CodeAlpha_Language-Translation-Tool',
       ],
+      certificateUrl: '/assets/certificates/codealpha-certificate.pdf',
+      linkedinUrl: 'https://lnkd.in/p/dMWnaieF', // Add the URL of your LinkedIn post here
     },
     {
       id: 'brinly-beam',
@@ -257,6 +268,8 @@ export const PORTFOLIO_DATA = {
         'HTML & CSS frontend',
         'Product browsing & purchasing',
       ],
+      certificateUrl: '/assets/certificates/brinly-beam-certificate.pdf',
+      linkedinUrl: 'https://lnkd.in/p/dRcGCnUn', // Add the URL of your LinkedIn post here
     },
   ] as AchievementItem[],
   skills: [
