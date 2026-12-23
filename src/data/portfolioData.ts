@@ -672,7 +672,7 @@ export const PORTFOLIO_DATA = {
     greeting: "Hi! Welcome to Nilay Dhruv's portfolio.",
     buttonLabel: 'LISTEN TO MY INTRODUCTION',
     script:
-      "Hey there! Welcome to my portfolio! I'm Nilay Dhruv, an aspiring AI Engineer and Python Developer currently pursuing B.Tech in Information Technology at Gandhinagar University. I'm passionate about Artificial Intelligence, Machine Learning, and building innovative technology solutions. I've worked on projects like SkillSetra, Voice Assistant, Hand-Controlled Game, and Women Safety App. Some of my proud achievements include reaching the Top 20 in India at AITHÔN 2.0 with Team Provexa and Top 10 at Robofest 4.0, where I also contributed to a patented design. I love learning new technologies, solving real-world problems, and turning ideas into reality. Feel free to explore my work, and let's connect and build something amazing together!",
+      "Hey there! Welcome to my portfolio! I'm Nilay Dhruv, an aspiring a AI Engineer and Python Developer,currently pursuing B.Tech in Information Technology at Gandhinagar University. I'm passionate about Artificial Intelligence, Machine Learning, and building innovative technology solutions. I've worked on projects like SkillSetra, Voice Assistant, Hand-Controlled Game, and Women Safety App. Some of my proud achievements include reaching the Top 20 in India at AITHÔN 2.0 with Team Provexa and Top 10 in india at Robofest 5.0, where I also contributed to a patented design. I love learning new technologies, solving real-world problems, and turning ideas into reality. Feel free to explore my work, and let's connect and build something amazing together!",
     faqs: [
       {
         question: 'What are Nilay’s core skills?',
@@ -690,7 +690,7 @@ export const PORTFOLIO_DATA = {
         question: 'What achievements has he earned?',
         keywords: ['achievement', 'award', 'hackathon', 'aithon', 'robofest', 'be10x', 'recognition'],
         answer:
-          'With Team Provexa, Nilay achieved Top 20 in India at Aithôn 2.0 representing Gandhinagar University. He also participated in Robofest 4.0, completed the Be10x Claude AI Tools Workshop, and completed internships at Brinly Beam and CodeAlpha.',
+          'With Team Provexa, Nilay achieved Top 20 in India at Aithôn 2.0 representing Gandhinagar University. He also participated in Robofest 5.0 which at final round, completed the Be10x Claude AI Tools Workshop, and completed internships at Brinly Beam and CodeAlpha.',
       },
       {
         question: 'How can I contact Nilay?',
